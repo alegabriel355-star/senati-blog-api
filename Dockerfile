@@ -1,7 +1,11 @@
-version: '2.4'
 
 
 
+
+
+
+
+# Imagen base de Node.js
 
 FROM node:20-alpine
 
