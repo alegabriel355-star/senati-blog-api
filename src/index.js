@@ -4,8 +4,8 @@ const cors = require('cors');
 require('dotenv').config();
 
 // Importar rutas
-const authorRoutes = require('./routers/authorRoutes');
-const postRoutes = require('./routers/postRoutes');
+const authorRoutes = require('./routes/authorRoutes');
+const postRoutes = require('./routes/postRoutes');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
