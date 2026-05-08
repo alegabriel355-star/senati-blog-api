@@ -1,3 +1,8 @@
+version: '2.4'
+
+
+
+
 FROM node:20-alpine
 
 
